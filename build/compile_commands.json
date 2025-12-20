@@ -1,0 +1,44 @@
+[
+{
+  "directory": "/home/oleg/Документы/My_Project-C-/build/bitwise",
+  "command": "/usr/bin/g++  -I/home/oleg/Документы/My_Project-C-/C++Homework/lib -pedantic -Wall -Wextra -g -std=gnu++17 -o CMakeFiles/bitwise.dir/bitwise.cpp.o -c /home/oleg/Документы/My_Project-C-/C++Homework/bitwise/bitwise.cpp",
+  "file": "/home/oleg/Документы/My_Project-C-/C++Homework/bitwise/bitwise.cpp",
+  "output": "bitwise/CMakeFiles/bitwise.dir/bitwise.cpp.o"
+},
+{
+  "directory": "/home/oleg/Документы/My_Project-C-/build/fractal",
+  "command": "/usr/bin/g++  -I/home/oleg/Документы/My_Project-C-/C++Homework/lib -isystem /usr/lib/fltk -pedantic -Wall -Wextra -g -std=gnu++17 -o CMakeFiles/fractal.dir/main.cpp.o -c /home/oleg/Документы/My_Project-C-/C++Homework/fractal/main.cpp",
+  "file": "/home/oleg/Документы/My_Project-C-/C++Homework/fractal/main.cpp",
+  "output": "fractal/CMakeFiles/fractal.dir/main.cpp.o"
+},
+{
+  "directory": "/home/oleg/Документы/My_Project-C-/build/fractal",
+  "command": "/usr/bin/g++  -I/home/oleg/Документы/My_Project-C-/C++Homework/lib -isystem /usr/lib/fltk -pedantic -Wall -Wextra -g -std=gnu++17 -o CMakeFiles/fractal.dir/__/lib/vec/vec2d.cpp.o -c /home/oleg/Документы/My_Project-C-/C++Homework/lib/vec/vec2d.cpp",
+  "file": "/home/oleg/Документы/My_Project-C-/C++Homework/lib/vec/vec2d.cpp",
+  "output": "fractal/CMakeFiles/fractal.dir/__/lib/vec/vec2d.cpp.o"
+},
+{
+  "directory": "/home/oleg/Документы/My_Project-C-/build/fractal",
+  "command": "/usr/bin/g++  -I/home/oleg/Документы/My_Project-C-/C++Homework/lib -isystem /usr/lib/fltk -pedantic -Wall -Wextra -g -std=gnu++17 -o CMakeFiles/fractal.dir/__/lib/poly/poly.cpp.o -c /home/oleg/Документы/My_Project-C-/C++Homework/lib/poly/poly.cpp",
+  "file": "/home/oleg/Документы/My_Project-C-/C++Homework/lib/poly/poly.cpp",
+  "output": "fractal/CMakeFiles/fractal.dir/__/lib/poly/poly.cpp.o"
+},
+{
+  "directory": "/home/oleg/Документы/My_Project-C-/build/fractal",
+  "command": "/usr/bin/g++  -I/home/oleg/Документы/My_Project-C-/C++Homework/lib -isystem /usr/lib/fltk -pedantic -Wall -Wextra -g -std=gnu++17 -o CMakeFiles/fractal.dir/__/lib/Graph_lib/Graph.cpp.o -c /home/oleg/Документы/My_Project-C-/C++Homework/lib/Graph_lib/Graph.cpp",
+  "file": "/home/oleg/Документы/My_Project-C-/C++Homework/lib/Graph_lib/Graph.cpp",
+  "output": "fractal/CMakeFiles/fractal.dir/__/lib/Graph_lib/Graph.cpp.o"
+},
+{
+  "directory": "/home/oleg/Документы/My_Project-C-/build/fractal",
+  "command": "/usr/bin/g++  -I/home/oleg/Документы/My_Project-C-/C++Homework/lib -isystem /usr/lib/fltk -pedantic -Wall -Wextra -g -std=gnu++17 -o CMakeFiles/fractal.dir/__/lib/Graph_lib/GUI.cpp.o -c /home/oleg/Документы/My_Project-C-/C++Homework/lib/Graph_lib/GUI.cpp",
+  "file": "/home/oleg/Документы/My_Project-C-/C++Homework/lib/Graph_lib/GUI.cpp",
+  "output": "fractal/CMakeFiles/fractal.dir/__/lib/Graph_lib/GUI.cpp.o"
+},
+{
+  "directory": "/home/oleg/Документы/My_Project-C-/build/fractal",
+  "command": "/usr/bin/g++  -I/home/oleg/Документы/My_Project-C-/C++Homework/lib -isystem /usr/lib/fltk -pedantic -Wall -Wextra -g -std=gnu++17 -o CMakeFiles/fractal.dir/__/lib/Graph_lib/Window.cpp.o -c /home/oleg/Документы/My_Project-C-/C++Homework/lib/Graph_lib/Window.cpp",
+  "file": "/home/oleg/Документы/My_Project-C-/C++Homework/lib/Graph_lib/Window.cpp",
+  "output": "fractal/CMakeFiles/fractal.dir/__/lib/Graph_lib/Window.cpp.o"
+}
+]

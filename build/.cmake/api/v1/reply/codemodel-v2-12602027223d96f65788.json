@@ -1,0 +1,126 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : "."
+				},
+				{
+					"build" : "bitwise",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-bitwise-Debug-16043b09aab6afe5bc59.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "bitwise",
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"build" : "fractal",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-fractal-Debug-0e5aa6e57b9a75846e79.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 2,
+					"source" : "fractal",
+					"targetIndexes" : 
+					[
+						1
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "lessons"
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "bitwise",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						2
+					],
+					"name" : "fractal",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "bitwise::@a79fee84b483fd13b9f8",
+					"jsonFile" : "target-bitwise-Debug-2ebcc4fafcf2c2535f7b.json",
+					"name" : "bitwise",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "fractal::@95c096de1a9798102373",
+					"jsonFile" : "target-fractal-Debug-a9e3833f2f13c596704c.json",
+					"name" : "fractal",
+					"projectIndex" : 2
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/oleg/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/My_Project-C-/build",
+		"source" : "/home/oleg/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/My_Project-C-/C++Homework"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
